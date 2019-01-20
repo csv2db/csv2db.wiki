@@ -75,6 +75,14 @@ $ cd csv2db-1.1.0
 $
 ```
 
+## Installing the database driver
+You only need to install the driver(s) for the databases that you want to load data into.
+The installation is easiest performed using `pip`.
+If you do not have `pip` installed, please see the [pip installation instructions](https://pip.pypa.io/en/stable/installing/)
+
+### Installing the Oracle Database driver
+
+
 # Installing csv2db on Linux
 
 # Installing csv2db on Windows
