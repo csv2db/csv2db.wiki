@@ -23,7 +23,7 @@
 
 First make sure that you have Python installed. You can do this by just typing `python --version` in a terminal window. Depending on your setup Python 3 might be installed as either `python3` or `python3.N` where N is the number of the MINOR release, for example `python3.6` or `python3.7`.
 
-```shell
+```bash
 $ python3.7 --version
 Python 3.7.0
 ```
@@ -35,7 +35,7 @@ If you happen to be an advanced user we recommend [Installing Python 3 on Mac OS
 
 You can install csv2db in two ways. If you happen to have `git` on your machine, you can just clone this Git repository:
 
-```shell
+```bash
 $ git clone https://github.com/gvenzl/csv2db
 Cloning into 'csv2db'...
 remote: Enumerating objects: 183, done.
@@ -49,7 +49,7 @@ $
 ```
 If you don't have `git` you can just download the [latest release of `csv2db` from GitHub](https://github.com/gvenzl/csv2db/releases/latest) and unzip it.
 
-```shell
+```bash
 $ unzip csv2db-1.1.0.zip
 Archive:  csv2db-1.1.0.zip
 203f9542d863a93ee956688f018a6f26ea6ffec9
@@ -81,7 +81,62 @@ The installation is easiest performed using `pip`.
 If you do not have `pip` installed, please see the [pip installation instructions](https://pip.pypa.io/en/stable/installing/).
 
 ### Installing the Oracle Database driver
+The Oracle Database driver requires the [Oracle Instant Client](https://www.oracle.com/technetwork/database/database-technologies/instant-client/overview/index.html) libraries to be present in `~/lib`.
+```bash
+$ mkdir ~/lib
+$ cd ~/lib
+$ unzip instantclient-basic-macos.x64-12.2.0.1.0.zip
+$ rm instantclient-basic-macos.x64-12.2.0.1.0.zip
+```
+Once in place, you can install the Python driver itself:
+```bash
+$ python3 -m pip install cx_Oracle --user
+Collecting cx_Oracle
+Installing collected packages: cx-Oracle
+Successfully installed cx-Oracle-7.0.0
+$
+```
 
+See the [cx_Oracle Installation Guide](https://cx-oracle.readthedocs.io/en/latest/installation.html#installing-cx-oracle-on-macos) for further information.
+
+### Installing the MySQL driver
+```bash
+$ python3 -m pip install mysql-connector-python --user
+Collecting mysql-connector-python
+  Downloading https://files.pythonhosted.org/packages/ec/ce/0edafa96159f1035add21f1834a50ac89b1cbdc913b698c5e3faca0de82c/mysql_connector_python-8.0.14-cp37-cp37m-macosx_10_13_x86_64.whl (3.5MB)
+    100% |████████████████████████████████| 3.5MB 3.2MB/s
+Requirement already satisfied: protobuf>=3.0.0 in /usr/local/lib/python3.7/site-packages (from mysql-connector-python) (3.6.1)
+Requirement already satisfied: six>=1.9 in /usr/local/lib/python3.7/site-packages (from protobuf>=3.0.0->mysql-connector-python) (1.12.0)
+Requirement already satisfied: setuptools in /usr/local/lib/python3.7/site-packages (from protobuf>=3.0.0->mysql-connector-python) (40.2.0)
+Installing collected packages: mysql-connector-python
+Successfully installed mysql-connector-python-8.0.14
+$
+```
+
+### Installing the PostgreSQL driver
+
+```bash
+$ python3 -m pip install psycopg2-binary --user
+Collecting psycopg2-binary
+  Using cached https://files.pythonhosted.org/packages/fe/df/933e81c7fa95a915a9d67bd5736963a99513568f82cfc937c76d0d6f3414/psycopg2_binary-2.7.6.1-cp37-cp37m-macosx_10_6_intel.macosx_10_9_intel.macosx_10_9_x86_64.macosx_10_10_intel.macosx_10_10_x86_64.whl
+Installing collected packages: psycopg2-binary
+Successfully installed psycopg2-binary-2.7.6.1
+$
+```
+
+### Installing the Db2 driver
+```bash
+$ python3 -m pip install ibm_db --user
+Collecting ibm_db
+  Using cached https://files.pythonhosted.org/packages/3f/61/389c6decacfed61c2724005b8c2be61f2c699f731b53af13517e5a0e6e98/ibm_db-2.0.9.tar.gz
+Building wheels for collected packages: ibm-db
+  Running setup.py bdist_wheel for ibm-db ... done
+  Stored in directory: /Users/gvenzl/Library/Caches/pip/wheels/ef/89/0f/54c86862cc233535d07492a6f58ad5905e9bf922fb27e72a68
+Successfully built ibm-db
+Installing collected packages: ibm-db
+Successfully installed ibm-db-2.0.9
+$
+```
 
 # Installing csv2db on Linux
 
