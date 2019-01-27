@@ -1,8 +1,15 @@
 # Welcome to the csv2db Installation Guide
 
+## Table of Contents
+[Supported databases](#supported-databases)
+[Prerequisites](#prerequisites)  
+[Installing csv2db on Mac OS X](#installing-csv2db-on-mac-os-x)  
+[Installing csv2db on Linux](#installing-csv2db-on-linux)  
+[Installing csv2db on Windows](#installing-csv2db-on-windows)
+
 `csv2db` is written in [Python](https://www.python.org/) and can therefore run on any platform that supports Python 3.6 and later.
 
-`csv2db` supports following databases:
+# Supported databases
 
 * [Oracle Database](https://www.oracle.com/database/technologies/)
 * [MySQL](https://www.mysql.com/)
