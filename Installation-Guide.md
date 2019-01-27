@@ -4,7 +4,6 @@
 [Supported databases](#supported-databases)  
 [Prerequisites](#prerequisites)  
 [Installing csv2db on Mac OS X](#installing-csv2db-on-mac-os-x)  
-[Installing csv2db on Linux](#installing-csv2db-on-linux)  
 [Installing csv2db on Windows](#installing-csv2db-on-windows)
 
 `csv2db` is written in [Python](https://www.python.org/) and can therefore run on any platform that supports Python 3.6 and later.
@@ -24,7 +23,7 @@
 * [psycopg2-binary](https://pypi.org/project/psycopg2-binary/) 2.7.6.1+ for PostgreSQL support
 * [ibm_db](https://pypi.org/project/ibm_db/) 2.0.9+ for Db2 support
 
-# Installing csv2db on Mac OS X
+# Installing csv2db on Mac OS X and Linux
 
 ## Installing Python
 
@@ -36,14 +35,14 @@ Python 3.7.0
 ```
 If Python is not installed, meaning the terminal doesn't show an output similar to this, please go ahead and download and install it from [python.org](https://www.python.org/downloads/mac-osx/)
 
-If you happen to be an advanced user we recommend [Installing Python 3 on Mac OS X](https://docs.python-guide.org/starting/install3/osx/) from the Hitchhiker's Guide to Python.
+If you happen to be an advanced user we recommend [Installing Python 3 on Mac OS X](https://docs.python-guide.org/starting/install3/osx/) or [Installing Python 3 on Linux](https://docs.python-guide.org/starting/install3/linux/) from the Hitchhiker's Guide to Python.
 
 ## Installing csv2db
 
 You can install csv2db in two ways. If you happen to have `git` on your machine, you can just clone this Git repository:
 
 ```bash
-$ git clone https://github.com/gvenzl/csv2db
+$ git clone https://github.com/csv2db/csv2db
 Cloning into 'csv2db'...
 remote: Enumerating objects: 183, done.
 remote: Counting objects: 100% (183/183), done.
@@ -54,7 +53,7 @@ Resolving deltas: 100% (89/89), done.
 $ cd csv2db/
 $
 ```
-If you don't have `git` you can just download the [latest release of `csv2db` from GitHub](https://github.com/gvenzl/csv2db/releases/latest) and unzip it.
+If you don't have `git` you can just download the [latest release of `csv2db` from GitHub](https://github.com/csv2db/csv2db/releases/latest) and unzip it.
 
 ```bash
 $ unzip csv2db-1.1.0.zip
@@ -145,6 +144,6 @@ Successfully installed ibm-db-2.0.9
 $
 ```
 
-# Installing csv2db on Linux
-
 # Installing csv2db on Windows
+
+## HELP WANTED!
