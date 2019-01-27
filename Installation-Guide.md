@@ -1,7 +1,7 @@
 # Welcome to the csv2db Installation Guide
 
 ## Table of Contents
-[Supported databases](#supported-databases)
+[Supported databases](#supported-databases)  
 [Prerequisites](#prerequisites)  
 [Installing csv2db on Mac OS X](#installing-csv2db-on-mac-os-x)  
 [Installing csv2db on Linux](#installing-csv2db-on-linux)  
