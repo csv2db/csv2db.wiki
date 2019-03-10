@@ -161,7 +161,7 @@ Done
 Closing database connection.
 ```
 
-`csv2db` will load all values as strings. You can either load all data into a staging table with all columns being strings as well, or rely on implicit data type converion on the database side.
+`csv2db` will load all values as strings. You can either load all data into a staging table with all columns being strings as well, or rely on implicit data type conversion on the database side.
 
 ## Create a staging table
 
@@ -238,6 +238,28 @@ CREATE TABLE STAGING
 ```
 
 The idea is to have a staging table that data can be loaded into first and then figure out the correct data types for each column.
+
+## Loading a file with a different column separator
+`csv2db` can also load files with a different column separator, e.g. `|`, or `TAB`. In such case you will have to specify the separator via the `-s` or `--separator` parameter:
+
+### Example: Pipe delimited files (`|`)
+
+```console
+$ ./csv2db load -f test/resources/201812-citibike-tripdata.psv -t citibikes -s "|" -u csv_data -p csv_data -d ORCLPDB1
+
+Loading file test/resources/201812-citibike-tripdata.psv
+Done
+```
+
+### Example: Tabulator delimited files (`\t`)
+Tabulators are not easily passed on via the command line. On Mac OS X you have to first press `[Ctrl]`+`[V]` followed by the `[TAB]` key. The tabulator character has to appear between `""` or `''`, otherwise the shell will remove it and not pass it to `csv2db`:
+
+```console
+$ ./csv2db load -f test/resources/201812-citibike-tripdata.tsv -t citibikes -s "	" -u csv_data -p csv_data -d ORCLPDB1
+
+Loading file test/resources/201812-citibike-tripdata.tsv
+Done
+```
 
 # LICENSE
 
