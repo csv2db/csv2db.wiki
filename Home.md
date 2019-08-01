@@ -1,4 +1,13 @@
 # Welcome to the csv2db wiki
+```
+                  ___       ____  
+  ___________   _|__ \ ____/ / /_ 
+ / ___/ ___/ | / /_/ // __  / __ \
+/ /__(__  )| |/ / __// /_/ / /_/ /
+\___/____/ |___/____/\____/_____/ 
+                                  
+```
+
 
 `csv2db` is a command line tool written in Python that makes loading CSV files into a database table easy.
 
