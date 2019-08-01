@@ -1,18 +1,5 @@
 # Loading a single CSV file into a database table
 
-Syntax:
-
-```bash
-$ ./csv2db load \
-    -f CSV_FILE \
-    -o DATABASE_TYPE \
-    -t MY_TABLE \
-    -u DATABASE_USER \
-    -p DATABASE_USER_PASSWORD \
-    -m DATABASE_HOST \
-    -d DATABASE_NAME
-```
-
 Example:
 
 ```bash
@@ -26,13 +13,11 @@ $ ./csv2db load \
     -d MYORACLEPDB1
 ```
 
-# Loading all CSV files from a directory into a database table
-
 Syntax:
 
 ```bash
 $ ./csv2db load \
-    -f DIRECTORY \
+    -f CSV_FILE \
     -o DATABASE_TYPE \
     -t MY_TABLE \
     -u DATABASE_USER \
@@ -40,6 +25,7 @@ $ ./csv2db load \
     -m DATABASE_HOST \
     -d DATABASE_NAME
 ```
+# Loading all CSV files from a directory into a database table
 
 Example:
 
@@ -54,13 +40,11 @@ $ ./csv2db load \
     -d MYORACLEPDB1
 ```
 
-# Loading some CSV files from a directory into a database table
-
 Syntax:
 
 ```bash
 $ ./csv2db load \
-    -f DIRECTORY/FILE_PATTERN \
+    -f DIRECTORY \
     -o DATABASE_TYPE \
     -t MY_TABLE \
     -u DATABASE_USER \
@@ -68,6 +52,8 @@ $ ./csv2db load \
     -m DATABASE_HOST \
     -d DATABASE_NAME
 ```
+
+# Loading some CSV files from a directory into a database table
 
 Example:
 
@@ -80,4 +66,17 @@ $ ./csv2db load \
     -p supersecret \
     -m dbserver1 \
     -d MYORACLEPDB1
+```
+
+Syntax:
+
+```bash
+$ ./csv2db load \
+    -f DIRECTORY/FILE_PATTERN \
+    -o DATABASE_TYPE \
+    -t MY_TABLE \
+    -u DATABASE_USER \
+    -p DATABASE_USER_PASSWORD \
+    -m DATABASE_HOST \
+    -d DATABASE_NAME
 ```
