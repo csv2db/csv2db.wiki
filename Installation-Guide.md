@@ -165,6 +165,11 @@ Successfully installed psycopg2-binary-2.7.6.1
 $
 ```
 
+### Installing the SQL Server driver
+The `pymssql` driver on Mac and Linux works over the [`FreeTDS`](https://www.freetds.org/) protocol.
+
+See the [pymssql Installation documentation](http://pymssql.org/en/stable/) for further information.
+
 ### Installing the Db2 driver
 ```bash
 $ python3 -m pip install ibm_db --user
