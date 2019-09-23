@@ -6,7 +6,7 @@
 ### [Installing csv2db on Mac OS X and Linux](#installing-csv2db-on-mac-os-x-and-linux)  
 #### [Installing Python](#installing-python)  
 #### [Installing csv2db](#installing-csv2db)  
-#### [Installing the database driver(s)](#installing-the-database-driver)  
+#### [Installing the database driver(s)](#installing-the-database-drivers-1)  
 ### [Installing csv2db on Windows](#installing-csv2db-on-windows)
 
 `csv2db` is written in [Python](https://www.python.org/) and can therefore run on any platform that supports Python 3.6 and later.
