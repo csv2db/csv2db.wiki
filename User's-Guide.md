@@ -99,12 +99,12 @@ optional arguments:
 $ ./csv2db load -f test/resources/201811-citibike-tripdata.csv -t citibikes -u csv_data -p csv_data -d ORCLPDB1
 
 Loading file test/resources/201811-citibike-tripdata.csv
-Done
+File loaded.
 
 $ ./csv2db load -f test/resources/201811-citibike-tripdata.csv.gz -t citibikes -u csv_data -p csv_data -d ORCLPDB1
 
 Loading file test/resources/201811-citibike-tripdata.csv.gz
-Done
+File loaded.
 ```
 
 `csv2db` `--verbose` option will provide verbose output.
@@ -112,11 +112,12 @@ Done
 ```console
 $ ./csv2db load -f test/resources/201811-citibike-tripdata.csv -t citibikes -u csv_data -p csv_data -d ORCLPDB1 --verbose
 Finding file(s).
+Found 1 file(s).
 Establishing database connection.
 
 Loading file test/resources/201811-citibike-tripdata.csv
-10 rows loaded
-Done
+16 rows loaded.
+File loaded.
 
 Closing database connection.
 ```
@@ -126,23 +127,24 @@ Closing database connection.
 ***Note:** Strings including wildcard characters have to be enclosed in `""`*
 
 ```console
-$ ./csv2db load -f "test/resources/2018*" -t citibikes -u csv_data -p csv_data -d ORCLPDB1 --verbose
+$ ./csv2db load -f "test/resources/201811*" -t citibikes -u csv_data -p csv_data -d ORCLPDB1 --verbose
 Finding file(s).
+Found 3 file(s).
 Establishing database connection.
 
 Loading file test/resources/201811-citibike-tripdata.csv
-10 rows loaded
-Done
+16 rows loaded.
+File loaded.
 
 
 Loading file test/resources/201811-citibike-tripdata.csv.gz
-10 rows loaded
-Done
+10 rows loaded.
+File loaded.
 
 
 Loading file test/resources/201811-citibike-tripdata.csv.zip
-10 rows loaded
-Done
+10 rows loaded.
+File loaded.
 
 Closing database connection.
 ```
@@ -150,21 +152,22 @@ Closing database connection.
 ```console
 $ ./csv2db load -f test/resources -t citibikes -u csv_data -p csv_data -d ORCLPDB1 --verbose
 Finding file(s).
+Found 3 file(s).
 Establishing database connection.
 
 Loading file test/resources/201811-citibike-tripdata.csv
-10 rows loaded
-Done
+16 rows loaded.
+File loaded.
 
 
 Loading file test/resources/201811-citibike-tripdata.csv.gz
-10 rows loaded
-Done
+10 rows loaded.
+File loaded.
 
 
 Loading file test/resources/201811-citibike-tripdata.csv.zip
-10 rows loaded
-Done
+10 rows loaded.
+File loaded.
 
 Closing database connection.
 ```
@@ -179,21 +182,21 @@ Closing database connection.
 $ ./csv2db generate -f test/resources/201811-citibike-tripdata.csv
 CREATE TABLE <TABLE NAME>
 (
-  END_STATION_ID VARCHAR2(4000),
-  STOPTIME VARCHAR2(4000),
-  START_STATION_LATITUDE VARCHAR2(4000),
-  GENDER VARCHAR2(4000),
-  END_STATION_LATITUDE VARCHAR2(4000),
-  BIRTH_YEAR VARCHAR2(4000),
-  START_STATION_ID VARCHAR2(4000),
-  START_STATION_NAME VARCHAR2(4000),
-  STARTTIME VARCHAR2(4000),
-  USERTYPE VARCHAR2(4000),
-  END_STATION_LONGITUDE VARCHAR2(4000),
-  END_STATION_NAME VARCHAR2(4000),
-  BIKEID VARCHAR2(4000),
-  TRIPDURATION VARCHAR2(4000),
-  START_STATION_LONGITUDE VARCHAR2(4000)
+  TRIPDURATION VARCHAR(1000),
+  STARTTIME VARCHAR(1000),
+  STOPTIME VARCHAR(1000),
+  START_STATION_ID VARCHAR(1000),
+  START_STATION_NAME VARCHAR(1000),
+  START_STATION_LATITUDE VARCHAR(1000),
+  START_STATION_LONGITUDE VARCHAR(1000),
+  END_STATION_ID VARCHAR(1000),
+  END_STATION_NAME VARCHAR(1000),
+  END_STATION_LATITUDE VARCHAR(1000),
+  END_STATION_LONGITUDE VARCHAR(1000),
+  BIKEID VARCHAR(1000),
+  USERTYPE VARCHAR(1000),
+  BIRTH_YEAR VARCHAR(1000),
+  GENDER VARCHAR(1000)
 );
 ```
 
@@ -203,21 +206,21 @@ By default you will have to fill in the table name. You can also specify the tab
 $ ./csv2db generate -f test/resources/201811-citibike-tripdata.csv -t STAGING
 CREATE TABLE STAGING
 (
-  END_STATION_LATITUDE VARCHAR2(4000),
-  GENDER VARCHAR2(4000),
-  START_STATION_LATITUDE VARCHAR2(4000),
-  END_STATION_NAME VARCHAR2(4000),
-  BIRTH_YEAR VARCHAR2(4000),
-  START_STATION_NAME VARCHAR2(4000),
-  STOPTIME VARCHAR2(4000),
-  END_STATION_ID VARCHAR2(4000),
-  STARTTIME VARCHAR2(4000),
-  START_STATION_LONGITUDE VARCHAR2(4000),
-  START_STATION_ID VARCHAR2(4000),
-  BIKEID VARCHAR2(4000),
-  USERTYPE VARCHAR2(4000),
-  TRIPDURATION VARCHAR2(4000),
-  END_STATION_LONGITUDE VARCHAR2(4000)
+  TRIPDURATION VARCHAR(1000),
+  STARTTIME VARCHAR(1000),
+  STOPTIME VARCHAR(1000),
+  START_STATION_ID VARCHAR(1000),
+  START_STATION_NAME VARCHAR(1000),
+  START_STATION_LATITUDE VARCHAR(1000),
+  START_STATION_LONGITUDE VARCHAR(1000),
+  END_STATION_ID VARCHAR(1000),
+  END_STATION_NAME VARCHAR(1000),
+  END_STATION_LATITUDE VARCHAR(1000),
+  END_STATION_LONGITUDE VARCHAR(1000),
+  BIKEID VARCHAR(1000),
+  USERTYPE VARCHAR(1000),
+  BIRTH_YEAR VARCHAR(1000),
+  GENDER VARCHAR(1000)
 );
 ```
 
@@ -227,21 +230,21 @@ CREATE TABLE STAGING
 $ ./csv2db generate -f test/resources/201811-citibike-tripdata.csv -t STAGING -c CLOB
 CREATE TABLE STAGING
 (
-  START_STATION_ID CLOB,
-  END_STATION_ID CLOB,
-  START_STATION_NAME CLOB,
+  TRIPDURATION CLOB,
   STARTTIME CLOB,
+  STOPTIME CLOB,
+  START_STATION_ID CLOB,
+  START_STATION_NAME CLOB,
+  START_STATION_LATITUDE CLOB,
   START_STATION_LONGITUDE CLOB,
+  END_STATION_ID CLOB,
+  END_STATION_NAME CLOB,
+  END_STATION_LATITUDE CLOB,
   END_STATION_LONGITUDE CLOB,
-  GENDER CLOB,
   BIKEID CLOB,
   USERTYPE CLOB,
-  TRIPDURATION CLOB,
-  START_STATION_LATITUDE CLOB,
   BIRTH_YEAR CLOB,
-  END_STATION_NAME CLOB,
-  STOPTIME CLOB,
-  END_STATION_LATITUDE CLOB
+  GENDER CLOB
 );
 ```
 
@@ -256,17 +259,17 @@ The idea is to have a staging table that data can be loaded into first and then 
 $ ./csv2db load -f test/resources/201812-citibike-tripdata.psv -t citibikes -s "|" -u csv_data -p csv_data -d ORCLPDB1
 
 Loading file test/resources/201812-citibike-tripdata.psv
-Done
+File loaded.
 ```
 
 ### Example: Tabulator delimited files (`\t`)
 Tabulators are not easily passed on via the command line. On Mac OS X you have to first press `[Ctrl]`+`[V]` followed by the `[TAB]` key. The tabulator character has to appear between `""` or `''`, otherwise the shell will remove it and not pass it to `csv2db`:
 
 ```console
-$ ./csv2db load -f test/resources/201812-citibike-tripdata.tsv -t citibikes -s "	" -u csv_data -p csv_data -d ORCLPDB1
+$ ./csv2db load -f test/resources/201812-citibike-tripdata.tsv -t citibikes -s "  " -u csv_data -p csv_data -d ORCLPDB1
 
 Loading file test/resources/201812-citibike-tripdata.tsv
-Done
+File loaded.
 ```
 
 # LICENSE
