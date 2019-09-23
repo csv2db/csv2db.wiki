@@ -53,40 +53,73 @@ remote: Total 183 (delta 89), reused 169 (delta 75), pack-reused 0
 Receiving objects: 100% (183/183), 35.24 KiB | 7.05 MiB/s, done.
 Resolving deltas: 100% (89/89), done.
 $ cd csv2db/
+$ ./csv2db -h
+usage: csv2db [-h] {generate,gen,load,lo} ...
+
+A DB loader for CSV files.
+Version: 1.4.0
+(c) Gerald Venzl
+
+positional arguments:
+  {generate,gen,load,lo}
+    generate (gen)      Prints a CREATE TABLE SQL statement to create the
+                        table and columns based on the header row of the CSV
+                        file(s).
+    load (lo)           Loads the data from the CSV file(s) into the database.
+
+optional arguments:
+  -h, --help            show this help message and exit
 $
 ```
 If you don't have `git` you can just download the [latest release of `csv2db` from GitHub](https://github.com/csv2db/csv2db/releases/latest) and unzip it.
 
 ```bash
-$ unzip csv2db-1.1.0.zip
-Archive:  csv2db-1.1.0.zip
-203f9542d863a93ee956688f018a6f26ea6ffec9
-   creating: csv2db-1.1.0/
-  inflating: csv2db-1.1.0/.gitignore
-  inflating: csv2db-1.1.0/CHANGELOG.md
-  inflating: csv2db-1.1.0/LICENSE
-  inflating: csv2db-1.1.0/README.md
-  inflating: csv2db-1.1.0/csv2db
-   creating: csv2db-1.1.0/src/
-   creating: csv2db-1.1.0/src/python/
-  inflating: csv2db-1.1.0/src/python/config.py
-  inflating: csv2db-1.1.0/src/python/csv2db.py
-  inflating: csv2db-1.1.0/src/python/functions.py
-   creating: csv2db-1.1.0/test/
-   creating: csv2db-1.1.0/test/python/
-  inflating: csv2db-1.1.0/test/python/unit_tests.py
-   creating: csv2db-1.1.0/test/resources/
-  inflating: csv2db-1.1.0/test/resources/201811-citibike-tripdata.csv
- extracting: csv2db-1.1.0/test/resources/201811-citibike-tripdata.csv.gz
-  inflating: csv2db-1.1.0/test/resources/201811-citibike-tripdata.csv.zip
-$ cd csv2db-1.1.0
+$ unzip csv2db-1.3.1.zip
+Archive:  csv2db-1.3.1.zip
+d0bef022dcc507fb1be58f1fb23bf75d8240ca30
+   creating: csv2db-1.3.1/
+  inflating: csv2db-1.3.1/.gitignore
+  inflating: csv2db-1.3.1/CHANGELOG.md
+  inflating: csv2db-1.3.1/LICENSE
+  inflating: csv2db-1.3.1/README.md
+  inflating: csv2db-1.3.1/csv2db
+   creating: csv2db-1.3.1/src/
+   creating: csv2db-1.3.1/src/python/
+  inflating: csv2db-1.3.1/src/python/config.py
+  inflating: csv2db-1.3.1/src/python/csv2db.py
+  inflating: csv2db-1.3.1/src/python/functions.py
+   creating: csv2db-1.3.1/test/
+   creating: csv2db-1.3.1/test/python/
+  inflating: csv2db-1.3.1/test/python/unit_tests.py
+   creating: csv2db-1.3.1/test/resources/
+  inflating: csv2db-1.3.1/test/resources/201811-citibike-tripdata.csv
+ extracting: csv2db-1.3.1/test/resources/201811-citibike-tripdata.csv.gz
+  inflating: csv2db-1.3.1/test/resources/201811-citibike-tripdata.csv.zip
+  inflating: csv2db-1.3.1/test/resources/201812-citibike-tripdata.psv
+  inflating: csv2db-1.3.1/test/resources/201812-citibike-tripdata.tsv
+$ cd csv2db-1.3.1
+$ ./csv2db -h
+usage: csv2db [-h] {generate,gen,load,lo} ...
+
+A DB loader for CSV files.
+Version: 1.3.1
+(c) Gerald Venzl
+
+positional arguments:
+  {generate,gen,load,lo}
+    generate (gen)      Prints a CREATE TABLE SQL statement to create the
+                        table and columns based on the header row of the CSV
+                        file(s).
+    load (lo)           Loads the data from the CSV file(s) into the database.
+
+optional arguments:
+  -h, --help            show this help message and exit
 $
 ```
 
 ## Installing the database driver
-You only need to install the driver(s) for the databases that you want to load data into.
-The installation is easiest performed using `pip`.
-If you do not have `pip` installed, please see the [pip installation instructions](https://pip.pypa.io/en/stable/installing/).
+You **only** need to install the driver(s) for the databases that you want to load data into.
+This can be done by using the Python built-in `pip` module. For the individual driver installations, see below.
 
 ### Installing the Oracle Database driver
 The Oracle Database driver requires the [Oracle Instant Client](https://www.oracle.com/technetwork/database/database-technologies/instant-client/overview/index.html) libraries to be present in `~/lib`.
