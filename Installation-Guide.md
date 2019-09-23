@@ -143,15 +143,17 @@ The Oracle Database driver requires the [Oracle Instant Client](https://www.orac
 ```bash
 $ mkdir ~/lib
 $ cd ~/lib
-$ unzip instantclient-basic-macos.x64-12.2.0.1.0.zip
-$ rm instantclient-basic-macos.x64-12.2.0.1.0.zip
+$ mv ~/Downloads/instantclient-basic-macos.x64-19.3.0.0.0dbru.zip ~/lib/
+$ unzip instantclient-basic-macos.x64-19.3.0.0.0dbru.zip
+$ mv instantclient_19_3/* .
+$ rm -r instantclient-basic-macos.x64-12.2.0.1.0.zip instantclient_19_3/
 ```
 Once in place, you can install the Python driver itself:
 ```bash
 $ python3 -m pip install cx_Oracle --user
 Collecting cx_Oracle
 Installing collected packages: cx-Oracle
-Successfully installed cx-Oracle-7.0.0
+Successfully installed cx-Oracle-7.2.2
 $
 ```
 
@@ -193,6 +195,7 @@ Already downloaded: /Users/gvenzl/Library/Caches/Homebrew/downloads/127cf2886103
 🍺  /usr/local/Cellar/freetds/1.1.15_1: 2,141 files, 13.1MB
 $
 ```
+
 Once installed, or when on Linux, install the SQL Server driver:
 
 ```bash
