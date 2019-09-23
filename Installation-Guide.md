@@ -166,8 +166,25 @@ $
 ```
 
 ### Installing the SQL Server driver
-The `pymssql` driver on Mac and Linux works over the [`FreeTDS`](https://www.freetds.org/) protocol.
+The `pymssql` driver uses the [`FreeTDS`](https://www.freetds.org/) protocol. On Mac OS X only, this protocol needs to be installed first before installing the driver. If you happen to run on Linux, you can skip this step:
 
+```bash
+$ brew install freetds
+==> Downloading https://homebrew.bintray.com/bottles/freetds-1.1.15_1.high_sierra.bottle.tar.gz
+Already downloaded: /Users/gvenzl/Library/Caches/Homebrew/downloads/127cf28861035e48162898fce86cca291975b2d15822565e5171d12b40ac247e--freetds-1.1.15_1.high_sierra.bottle.tar.gz
+==> Pouring freetds-1.1.15_1.high_sierra.bottle.tar.gz
+🍺  /usr/local/Cellar/freetds/1.1.15_1: 2,141 files, 13.1MB
+$
+```
+Once installed, or when on Linux, install the SQL Server driver:
+
+```bash
+$ python3 -m pip install pymssql
+Collecting pymssql
+Installing collected packages: pymssql
+Successfully installed pymssql-2.1.4
+$ 
+```
 See the [pymssql Installation documentation](http://pymssql.org/en/stable/) for further information.
 
 ### Installing the Db2 driver
