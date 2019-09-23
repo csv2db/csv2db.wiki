@@ -8,6 +8,10 @@
 #### [Installing csv2db](#installing-csv2db-1)  
 #### [Installing the database driver(s)](#installing-the-database-drivers-1)  
 ##### [Installing the Oracle Database driver](#installing-the-oracle-database-driver-1)
+##### [Installing the MySQL driver](#installing-the-mysql-driver-1)
+##### [Installing the PostgreSQL driver](#installing-the-postgresql-driver-1)
+##### [Installing the SQL Server driver](#installing-the-sql-server-driver-1)
+##### [Installing the DB2 driver](#installing-the-db2-driver)
 ### [Installing csv2db on Windows](#installing-csv2db-on-windows-1)
 
 `csv2db` is written in [Python](https://www.python.org/) and can therefore run on any platform that supports Python 3.6 and later.
