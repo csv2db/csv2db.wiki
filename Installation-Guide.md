@@ -13,6 +13,7 @@
 * [Oracle Database](https://www.oracle.com/database/technologies/)
 * [MySQL](https://www.mysql.com/)
 * [PostgreSQL](https://www.postgresql.org/)
+* [SQL Server](https://www.microsoft.com/en-us/sql-server/)
 * [Db2](https://www.ibm.com/products/db2-database)
 
 # Prerequisites
@@ -21,6 +22,7 @@
 * [cx_Oracle](https://pypi.org/project/cx_Oracle/) 7.0.0+ for Oracle Database support
 * [mysql-connector-python](https://pypi.org/project/mysql-connector-python/) 8.0.13+ for MySQL support
 * [psycopg2-binary](https://pypi.org/project/psycopg2-binary/) 2.7.6.1+ for PostgreSQL support
+* [pymssql](https://pypi.org/project/pymssql/) version 2.1.4+
 * [ibm_db](https://pypi.org/project/ibm_db/) 2.0.9+ for Db2 support
 
 # Installing csv2db on Mac OS X and Linux
