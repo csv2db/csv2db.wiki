@@ -143,10 +143,10 @@ The Oracle Database driver requires the [Oracle Instant Client](https://www.orac
 ```bash
 $ mkdir ~/lib
 $ cd ~/lib
-$ mv ~/Downloads/instantclient-basic-macos.x64-19.3.0.0.0dbru.zip ~/lib/
-$ unzip instantclient-basic-macos.x64-19.3.0.0.0dbru.zip
-$ mv instantclient_19_3/* .
-$ rm -r instantclient-basic-macos.x64-12.2.0.1.0.zip instantclient_19_3/
+$ mv ~/Downloads/instantclient-basic-*.zip ~/lib/
+$ unzip instantclient-basic-*.zip
+$ mv instantclient_*/* .
+$ rm -r instantclient-basic-*.zip instantclient_*/
 ```
 Once in place, you can install the Python driver itself:
 ```bash
