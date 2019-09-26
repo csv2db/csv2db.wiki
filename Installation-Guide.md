@@ -1,4 +1,5 @@
 # Welcome to the csv2db Installation Guide
+`csv2db` is written in [Python](https://www.python.org/) and can therefore run on any platform that supports Python 3.6 and later.
 
 ## Table of Contents
 ### [Supported databases](#supported-databases-1)  
@@ -13,8 +14,6 @@
 ##### [Installing the SQL Server driver](#installing-the-sql-server-driver-1)
 ##### [Installing the Db2 driver](#installing-the-db2-driver-1)
 ### [Installing csv2db on Windows](#installing-csv2db-on-windows-1)
-
-`csv2db` is written in [Python](https://www.python.org/) and can therefore run on any platform that supports Python 3.6 and later.
 
 # Supported databases
 
