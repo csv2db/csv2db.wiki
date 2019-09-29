@@ -36,7 +36,7 @@
 
 ## Installing Python
 
-First make sure that you have Python installed. You can do this by just typing `python --version` in a terminal window. Depending on your setup Python 3 might be installed as either `python3` or `python3.N` where N is the number of the MINOR release, for example `python3.6` or `python3.7`.
+First make sure that you have Python installed. You can check whether it is by typing `python --version` in a terminal window. Depending on your setup Python 3 might be installed as either `python3` or `python3.N` where N is the number of the MINOR release, for example `python3.6` or `python3.7`.
 
 ```bash
 $ python3.7 --version
