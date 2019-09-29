@@ -36,13 +36,13 @@
 
 ## Installing Python
 
-First make sure that you have Python installed. You can check whether it is by typing `python --version` in a terminal window. Depending on your setup Python 3 might be installed as either `python3` or `python3.N` where N is the number of the MINOR release, for example `python3.6` or `python3.7`.
+First make sure that you have Python 3.6 or higher installed. You can check whether it is by typing `python --version` in a terminal window. Depending on your setup, Python 3 might be installed as either `python3` or `python3.N` where N is the number of the MINOR release, for example `python3.6` or `python3.7`.
 
 ```bash
 $ python3.7 --version
 Python 3.7.0
 ```
-If Python is not installed, meaning the terminal doesn't show an output similar to this, please go ahead and download and install it from [python.org](https://www.python.org/downloads/mac-osx/)
+If Python is not installed, meaning the terminal doesn't show an output similar to this, please go ahead and download and install it from [python.org](https://www.python.org/downloads/)
 
 If you happen to be an advanced user we recommend [Installing Python 3 on Mac OS X](https://docs.python-guide.org/starting/install3/osx/) or [Installing Python 3 on Linux](https://docs.python-guide.org/starting/install3/linux/) from the Hitchhiker's Guide to Python.
 
