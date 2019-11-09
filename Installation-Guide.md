@@ -26,11 +26,11 @@
 # Prerequisites
 
 * [Python 3.6+](https://www.python.org/downloads/)
-* [cx_Oracle](https://pypi.org/project/cx_Oracle/) 7.0.0+ for Oracle Database support
+* [cx-Oracle](https://pypi.org/project/cx-Oracle/) 7.0.0+ for Oracle Database support
 * [mysql-connector-python](https://pypi.org/project/mysql-connector-python/) 8.0.13+ for MySQL support
 * [psycopg2-binary](https://pypi.org/project/psycopg2-binary/) 2.7.6.1+ for PostgreSQL support
 * [pymssql](https://pypi.org/project/pymssql/) version 2.1.4+
-* [ibm_db](https://pypi.org/project/ibm_db/) 2.0.9+ for Db2 support
+* [ibm-db](https://pypi.org/project/ibm-db/) 2.0.9+ for Db2 support
 
 # Installing csv2db on Mac OS X and Linux
 
@@ -149,14 +149,14 @@ $ rm -r instantclient-basic-*.zip instantclient_*/
 ```
 Once in place, you can install the Python driver itself:
 ```bash
-$ python3 -m pip install cx_Oracle --user
-Collecting cx_Oracle
+$ python3 -m pip install cx-Oracle --user
+Collecting cx-Oracle
 Installing collected packages: cx-Oracle
 Successfully installed cx-Oracle-7.2.2
 $
 ```
 
-See the [cx_Oracle Installation Guide](https://cx-oracle.readthedocs.io/en/latest/installation.html#installing-cx-oracle-on-macos) for further information.
+See the [cx-Oracle Installation Guide](https://cx-oracle.readthedocs.io/en/latest/installation.html#installing-cx-oracle-on-macos) for further information.
 
 ### Installing the MySQL driver
 ```bash
@@ -209,9 +209,9 @@ See the [pymssql Installation documentation](http://pymssql.org/en/stable/) for 
 
 ### Installing the Db2 driver
 ```bash
-$ python3 -m pip install ibm_db --user
-Collecting ibm_db
-  Using cached https://files.pythonhosted.org/packages/3f/61/389c6decacfed61c2724005b8c2be61f2c699f731b53af13517e5a0e6e98/ibm_db-2.0.9.tar.gz
+$ python3 -m pip install ibm-db --user
+Collecting ibm-db
+  Using cached https://files.pythonhosted.org/packages/3f/61/389c6decacfed61c2724005b8c2be61f2c699f731b53af13517e5a0e6e98/ibm-db-2.0.9.tar.gz
 Building wheels for collected packages: ibm-db
   Running setup.py bdist_wheel for ibm-db ... done
   Stored in directory: /Users/gvenzl/Library/Caches/pip/wheels/ef/89/0f/54c86862cc233535d07492a6f58ad5905e9bf922fb27e72a68
