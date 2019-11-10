@@ -1,5 +1,5 @@
 # Welcome to the csv2db Installation Guide
-`csv2db` is written in [Python](https://www.python.org/) and can therefore run on any platform that supports Python 3.6 and later.
+`csv2db` is written in [Python](https://www.python.org/) and can therefore run on any platform that supports Python 3.6+.
 
 ## Table of Contents
 ### [Supported databases](#supported-databases-1)  
