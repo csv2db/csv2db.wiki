@@ -4,15 +4,14 @@
 ## Table of Contents
 ### [Supported databases](#supported-databases-1)  
 ### [Prerequisites](#prerequisites-1)  
+### [Installing Python](#installing-python-1)  
 ### [Installing csv2db](#installing-csv2db-1)  
-#### [Installing Python](#installing-python-1)  
-#### [Installing csv2db](#installing-csv2db-1)  
-#### [Installing the database driver(s)](#installing-the-database-drivers-1)  
-##### [Installing the Oracle Database driver](#installing-the-oracle-database-driver-1)
-##### [Installing the MySQL driver](#installing-the-mysql-driver-1)
-##### [Installing the PostgreSQL driver](#installing-the-postgresql-driver-1)
-##### [Installing the SQL Server driver](#installing-the-sql-server-driver-1)
-##### [Installing the Db2 driver](#installing-the-db2-driver-1)
+### [Installing the database driver(s)](#installing-the-database-drivers-1)  
+#### [Installing the Oracle Database driver](#installing-the-oracle-database-driver-1)
+#### [Installing the MySQL driver](#installing-the-mysql-driver-1)
+#### [Installing the PostgreSQL driver](#installing-the-postgresql-driver-1)
+#### [Installing the SQL Server driver](#installing-the-sql-server-driver-1)
+#### [Installing the Db2 driver](#installing-the-db2-driver-1)
 
 # Supported databases
 
@@ -31,11 +30,9 @@
 * [pymssql](https://pypi.org/project/pymssql/) version 2.1.4+
 * [ibm-db](https://pypi.org/project/ibm-db/) 2.0.9+ for Db2 support
 
-# Installing csv2db
+# Installing Python
 
-## Installing Python
-
-First make sure that you have Python 3.6 or higher installed. You can check whether it is by typing `python --version` in a terminal window. Depending on your setup, Python 3 might be installed as either `python3` or `python3.N` where N is the number of the MINOR release, for example `python3.6` or `python3.7`.
+First, make sure that you have Python 3.6 or higher installed. You can check whether it is by typing `python --version` in a terminal window. Depending on your setup, Python 3 might be installed as either `python3` or `python3.N` where N is the number of the MINOR release, for example `python3.6` or `python3.7`.
 
 ```bash
 $ python3.7 --version
@@ -47,7 +44,7 @@ You can also check out the following for advanced installation methods:
 * [Installing Python 3 on Mac OS X](https://docs.python-guide.org/starting/install3/osx/)
 * [Installing Python 3 on Linux](https://docs.python-guide.org/starting/install3/linux/)
 
-## Installing csv2db
+# Installing csv2db
 
 You can install csv2db in two ways. If you happen to have `git` on your machine, you can just clone this Git repository:
 
@@ -134,11 +131,11 @@ optional arguments:
 $
 ```
 
-## Installing the database driver(s)
+# Installing the database driver(s)
 You **only** need to install the driver(s) for the databases that you want to load data into.
 This can be done by using the Python built-in `pip` module. For the individual driver installations, see below.
 
-### Installing the Oracle Database driver
+## Installing the Oracle Database driver
 The Oracle Database driver requires the [Oracle Instant Client](https://www.oracle.com/technetwork/database/database-technologies/instant-client/overview/index.html) libraries to be present in `~/lib`.
 ```bash
 $ mkdir ~/lib
@@ -159,7 +156,7 @@ $
 
 See the [cx-Oracle Installation Guide](https://cx-oracle.readthedocs.io/en/latest/installation.html#installing-cx-oracle-on-macos) for further information.
 
-### Installing the MySQL driver
+## Installing the MySQL driver
 ```bash
 $ python3 -m pip install mysql-connector-python --user
 Collecting mysql-connector-python
@@ -184,7 +181,7 @@ Successfully installed psycopg2-binary-2.7.6.1
 $
 ```
 
-### Installing the SQL Server driver
+## Installing the SQL Server driver
 
 **Mac OS X only:** The `pymssql` driver uses the [`FreeTDS`](https://www.freetds.org/) protocol. On Mac OS X only, this protocol needs to be installed first before installing the driver. If you happen to run on Linux, you can skip this step:
 
@@ -208,7 +205,7 @@ $
 ```
 See the [pymssql Installation documentation](http://pymssql.org/en/stable/) for further information.
 
-### Installing the Db2 driver
+## Installing the Db2 driver
 ```bash
 $ python3 -m pip install ibm-db --user
 Collecting ibm-db
