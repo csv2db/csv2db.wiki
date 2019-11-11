@@ -38,7 +38,7 @@ First, make sure that you have Python 3.6 or higher installed. You can check whe
 $ python3.7 --version
 Python 3.7.0
 ```
-If Python is not installed, meaning the terminal doesn't show an output similar to this, please go ahead and download and install it from [python.org](https://www.python.org/downloads/)
+If Python is not installed, meaning the terminal doesn't show an output similar to this, please go ahead and download and install it from [python.org/downloads](https://www.python.org/downloads/)
 
 You can also check out the following for advanced installation methods:  
 * [Installing Python 3 on Mac OS X](https://docs.python-guide.org/starting/install3/osx/)
