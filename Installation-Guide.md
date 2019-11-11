@@ -4,7 +4,7 @@
 ## Table of Contents
 ### [Supported databases](#supported-databases-1)  
 ### [Prerequisites](#prerequisites-1)  
-### [Installing csv2db](#installing-csv2db)  
+### [Installing csv2db](#installing-csv2db-1)  
 #### [Installing Python](#installing-python-1)  
 #### [Installing csv2db](#installing-csv2db-1)  
 #### [Installing the database driver(s)](#installing-the-database-drivers-1)  
