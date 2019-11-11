@@ -4,7 +4,7 @@
 ## Table of Contents
 ### [Supported databases](#supported-databases-1)  
 ### [Prerequisites](#prerequisites-1)  
-### [Installing csv2db on Mac OS X and Linux](#installing-csv2db-on-mac-os-x-and-linux-1)  
+### [Installing csv2db](#installing-csv2db)  
 #### [Installing Python](#installing-python-1)  
 #### [Installing csv2db](#installing-csv2db-1)  
 #### [Installing the database driver(s)](#installing-the-database-drivers-1)  
@@ -13,7 +13,6 @@
 ##### [Installing the PostgreSQL driver](#installing-the-postgresql-driver-1)
 ##### [Installing the SQL Server driver](#installing-the-sql-server-driver-1)
 ##### [Installing the Db2 driver](#installing-the-db2-driver-1)
-### [Installing csv2db on Windows](#installing-csv2db-on-windows-1)
 
 # Supported databases
 
@@ -32,7 +31,7 @@
 * [pymssql](https://pypi.org/project/pymssql/) version 2.1.4+
 * [ibm-db](https://pypi.org/project/ibm-db/) 2.0.9+ for Db2 support
 
-# Installing csv2db on Mac OS X and Linux
+# Installing csv2db
 
 ## Installing Python
 
@@ -44,7 +43,9 @@ Python 3.7.0
 ```
 If Python is not installed, meaning the terminal doesn't show an output similar to this, please go ahead and download and install it from [python.org](https://www.python.org/downloads/)
 
-If you happen to be an advanced user we recommend [Installing Python 3 on Mac OS X](https://docs.python-guide.org/starting/install3/osx/) or [Installing Python 3 on Linux](https://docs.python-guide.org/starting/install3/linux/) from the Hitchhiker's Guide to Python.
+You can also check out the following for advanced installation methods:  
+* [Installing Python 3 on Mac OS X](https://docs.python-guide.org/starting/install3/osx/)
+* [Installing Python 3 on Linux](https://docs.python-guide.org/starting/install3/linux/)
 
 ## Installing csv2db
 
@@ -220,7 +221,3 @@ Installing collected packages: ibm-db
 Successfully installed ibm-db-2.0.9
 $
 ```
-
-# Installing csv2db on Windows
-
-## HELP WANTED!
