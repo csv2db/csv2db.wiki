@@ -111,7 +111,7 @@ Archive:  csv2db-1.4.0.zip
   inflating: csv2db-1.4.0/test/resources/bad/201811-citibike-tripdata-bad-data.csv
  extracting: csv2db-1.4.0/test/resources/bad/201811-citibike-tripdata-empty.csv
  extracting: csv2db-1.4.0/test/resources/bad/201811-citibike-tripdata-invalid.csv.zip
-$ cd cd csv2db-1.4.0
+$ cd csv2db-1.4.0
 $ ./csv2db -h
 usage: csv2db [-h] {generate,gen,load,lo} ...
 
