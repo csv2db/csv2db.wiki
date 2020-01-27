@@ -42,6 +42,7 @@ If Python is not installed, meaning the terminal doesn't show an output similar 
 
 You can also check out the following for advanced installation methods:  
 * [Installing Python 3 on Mac OS X](https://docs.python-guide.org/starting/install3/osx/)
+* [Installing Python 3 on Windows](https://docs.python-guide.org/starting/install3/win/)
 * [Installing Python 3 on Linux](https://docs.python-guide.org/starting/install3/linux/)
 
 # Installing csv2db
@@ -61,8 +62,8 @@ $ cd csv2db/
 $ ./csv2db -h
 usage: csv2db [-h] {generate,gen,load,lo} ...
 
-A DB loader for CSV files.
-Version: 1.4.0
+The CSV to database command line loader.
+Version: 1.4.2
 (c) Gerald Venzl
 
 positional arguments:
@@ -79,44 +80,44 @@ $
 If you don't have `git` you can just download the [latest release of `csv2db` from GitHub](https://github.com/csv2db/csv2db/releases/latest) and unzip it.
 
 ```bash
-$ unzip csv2db-1.4.0.zip
-Archive:  csv2db-1.4.0.zip
+$ unzip csv2db-1.4.2.zip
+Archive:  csv2db-1.4.2.zip
 69576b8f83ed7846582b8a635dba23dba92d4fee
-   creating: csv2db-1.4.0/
-  inflating: csv2db-1.4.0/.gitignore
-  inflating: csv2db-1.4.0/CHANGELOG.md
-  inflating: csv2db-1.4.0/LICENSE
-  inflating: csv2db-1.4.0/README.md
-  inflating: csv2db-1.4.0/csv2db
-  inflating: csv2db-1.4.0/icon.txt
-  inflating: csv2db-1.4.0/icon_transparent_1000x1000.png
-  inflating: csv2db-1.4.0/icon_transparent_500x150.png
-  inflating: csv2db-1.4.0/icon_white_1000x1000.png
-  inflating: csv2db-1.4.0/icon_white_500x150.png
-   creating: csv2db-1.4.0/src/
-   creating: csv2db-1.4.0/src/python/
-  inflating: csv2db-1.4.0/src/python/config.py
-  inflating: csv2db-1.4.0/src/python/csv2db.py
-  inflating: csv2db-1.4.0/src/python/functions.py
-   creating: csv2db-1.4.0/test/
-   creating: csv2db-1.4.0/test/python/
-  inflating: csv2db-1.4.0/test/python/unit_tests.py
-   creating: csv2db-1.4.0/test/resources/
-  inflating: csv2db-1.4.0/test/resources/201811-citibike-tripdata.csv
- extracting: csv2db-1.4.0/test/resources/201811-citibike-tripdata.csv.gz
-  inflating: csv2db-1.4.0/test/resources/201811-citibike-tripdata.csv.zip
-  inflating: csv2db-1.4.0/test/resources/201812-citibike-tripdata.psv
-  inflating: csv2db-1.4.0/test/resources/201812-citibike-tripdata.tsv
-   creating: csv2db-1.4.0/test/resources/bad/
-  inflating: csv2db-1.4.0/test/resources/bad/201811-citibike-tripdata-bad-data.csv
- extracting: csv2db-1.4.0/test/resources/bad/201811-citibike-tripdata-empty.csv
- extracting: csv2db-1.4.0/test/resources/bad/201811-citibike-tripdata-invalid.csv.zip
-$ cd csv2db-1.4.0
+   creating: csv2db-1.4.2/
+  inflating: csv2db-1.4.2/.gitignore
+  inflating: csv2db-1.4.2/CHANGELOG.md
+  inflating: csv2db-1.4.2/LICENSE
+  inflating: csv2db-1.4.2/README.md
+  inflating: csv2db-1.4.2/csv2db
+  inflating: csv2db-1.4.2/icon.txt
+  inflating: csv2db-1.4.2/icon_transparent_1000x1000.png
+  inflating: csv2db-1.4.2/icon_transparent_500x150.png
+  inflating: csv2db-1.4.2/icon_white_1000x1000.png
+  inflating: csv2db-1.4.2/icon_white_500x150.png
+   creating: csv2db-1.4.2/src/
+   creating: csv2db-1.4.2/src/python/
+  inflating: csv2db-1.4.2/src/python/config.py
+  inflating: csv2db-1.4.2/src/python/csv2db.py
+  inflating: csv2db-1.4.2/src/python/functions.py
+   creating: csv2db-1.4.2/test/
+   creating: csv2db-1.4.2/test/python/
+  inflating: csv2db-1.4.2/test/python/unit_tests.py
+   creating: csv2db-1.4.2/test/resources/
+  inflating: csv2db-1.4.2/test/resources/201811-citibike-tripdata.csv
+ extracting: csv2db-1.4.2/test/resources/201811-citibike-tripdata.csv.gz
+  inflating: csv2db-1.4.2/test/resources/201811-citibike-tripdata.csv.zip
+  inflating: csv2db-1.4.2/test/resources/201812-citibike-tripdata.psv
+  inflating: csv2db-1.4.2/test/resources/201812-citibike-tripdata.tsv
+   creating: csv2db-1.4.2/test/resources/bad/
+  inflating: csv2db-1.4.2/test/resources/bad/201811-citibike-tripdata-bad-data.csv
+ extracting: csv2db-1.4.2/test/resources/bad/201811-citibike-tripdata-empty.csv
+ extracting: csv2db-1.4.2/test/resources/bad/201811-citibike-tripdata-invalid.csv.zip
+$ cd csv2db-1.4.2
 $ ./csv2db -h
 usage: csv2db [-h] {generate,gen,load,lo} ...
 
-The CSV command line loader.
-Version: 1.4.0
+The CSV to database command line loader.
+Version: 1.4.2
 (c) Gerald Venzl
 
 positional arguments:
