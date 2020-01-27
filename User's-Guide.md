@@ -18,8 +18,8 @@ This is particularly useful if the format of the CSV files has changed over time
 $ ./csv2db -h
 usage: csv2db [-h] {generate,gen,load,lo} ...
 
-The CSV command line loader.
-Version: 1.4.0
+The CSV to database command line loader.
+Version: 1.4.2
 (c) Gerald Venzl
 
 positional arguments:
