@@ -1,3 +1,9 @@
+# Examples
+
+* [Loading a single CSV file into a database table](#loading-a-single-csv-file-into-a-database-table)
+* [Loading all CSV files from a directory into a database table](#loading-all-csv-files-from-a-directory-into-a-database-table)
+* [Loading some CSV files from a directory into a database table](#loading-some-csv-files-from-a-directory-into-a-database-table)
+
 # Loading a single CSV file into a database table
 
 Example:
