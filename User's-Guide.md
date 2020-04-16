@@ -251,7 +251,7 @@ CREATE TABLE STAGING
 The idea is to have a staging table that data can be loaded into first and then figure out the correct data types for each column.
 
 ## Loading a file with a different column separator
-`csv2db` can also load files with a different column separator, e.g. `|`, or `TAB`. In such case you will have to specify the separator via the `-s` or `--separator` parameter:
+`csv2db` can also load files with a different column separator and is capable to handle any one-character string, for example, `|`, or `TAB`. If you want to use a different separator, you will have to specify the separator via the `-s` or `--separator` parameter:
 
 ### Example: Pipe delimited files (`|`)
 
