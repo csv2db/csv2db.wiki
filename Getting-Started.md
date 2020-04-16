@@ -5,12 +5,12 @@ Example:
 ```bash
 $ ./csv2db load \
     -f ~/my-csv-file.csv \
-    -o oracle \
+    -o mysql \
     -t STAGING \
     -u gerald \
     -p supersecret \
     -m dbserver1 \
-    -d MYORACLEPDB1
+    -d mydb
 ```
 
 Syntax:
@@ -32,12 +32,12 @@ Example:
 ```bash
 $ ./csv2db load \
     -f ~/my-csv-files \
-    -o oracle \
+    -o mysql \
     -t STAGING \
     -u gerald \
     -p supersecret \
     -m dbserver1 \
-    -d MYORACLEPDB1
+    -d mydb
 ```
 
 Syntax:
@@ -60,12 +60,12 @@ Example:
 ```bash
 $ ./csv2db load \
     -f ~/my-csv-files/bike*2019*.csv \
-    -o oracle \
+    -o mysql \
     -t STAGING \
     -u gerald \
     -p supersecret \
     -m dbserver1 \
-    -d MYORACLEPDB1
+    -d mydb
 ```
 
 Syntax:
