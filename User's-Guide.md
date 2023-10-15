@@ -226,7 +226,7 @@ CREATE TABLE STAGING
 );
 ```
 
-`csv2db` will use `VARCHAR2(4000)` as default data type for all columns for the staging table. If you wish to use a different data type, you can specify it via the `-c` option:
+`csv2db` will use `VARCHAR(1000)` as the default data type for all columns for the staging table. If you wish to use a different data type, you can specify it via the `-c` option:
 
 ```sql
 $ ./csv2db generate -f test/resources/201811-citibike-tripdata.csv -t STAGING -c CLOB
